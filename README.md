@@ -2,10 +2,6 @@
 
 <img src="docs/images/banner.jpg" alt="마인드브릿지 배너" width="100%" />
 
-<a href="https://github.com/JiHyeokOh418/backapp">
-  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=700&size=24&duration=2800&pause=900&color=2BAE7E&center=true&vCenter=true&width=620&lines=%EC%A7%84%EB%A3%8C%EC%99%80+%EC%A7%84%EB%A3%8C+%EC%82%AC%EC%9D%B4%EB%A5%BC+%EC%9E%87%EB%8A%94+AI+%EB%A7%88%EC%9D%8C+%EB%8F%8C%EB%B4%84+%EC%95%B1;%ED%95%98%EB%A3%A8+4%EB%B2%88%2C+%EB%A7%88%EC%9D%8C%EC%9D%B4%EC%99%80+%ED%95%A8%EA%BB%98+%EB%8C%80%ED%99%94%ED%95%B4%EC%9A%94+%F0%9F%8C%B1;%EC%9C%84%ED%97%98+%EC%8B%A0%ED%98%B8%EB%8A%94+%EB%8B%B4%EB%8B%B9+%EC%9D%98%EC%82%AC%EC%97%90%EA%B2%8C+%EB%B0%94%EB%A1%9C+%F0%9F%A9%BA" alt="Typing SVG" />
-</a>
-
 # 🌱 마인드브릿지 (Mind Bridge)
 
 **진료와 진료 사이를 잇는 AI 마음 돌봄 앱**<br/>
